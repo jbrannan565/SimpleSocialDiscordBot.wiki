@@ -10,7 +10,7 @@ COMMAND_PREFIX="prefix"
 ```
 
 ## Recommended Attributes:
-'''
+```
 # The name of the channel in which you wish to do voting
 PARLIAMENT_CHANNEL="name w/ # omitted"
-'''
+```
